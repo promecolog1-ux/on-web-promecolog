@@ -1,2 +1,3 @@
-# on-web-promecolog
-работа над сайтом Hromecolog
+# Оn-web-promecolog
+# Работа над сайтом Promecolog
+Первые две страницы есть на Курсоре
